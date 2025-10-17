@@ -1,0 +1,16 @@
+body{
+    background: yellowgreen;
+}
+#datPer{
+    background: blueviolet;
+    border-radius: 2rem;
+    padding: 2%;
+}
+#perAcademic{
+    background: rgb(255, 0, 170);
+    border-radius: 2rem;
+    padding: 2%;
+}
+.encabezado{
+    background: rgb(218, 51, 218);
+}
